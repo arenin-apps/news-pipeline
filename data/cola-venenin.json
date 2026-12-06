@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://londonist.com/london/christmas-in-london/shard-christmas-lights-2026-advent-calendar",
-    "tipo": "noticia",
-    "arenin": 10639,
-    "fecha": "2026-11-12T14:23:00.025Z"
-  },
-  {
-    "url": "https://www.mylondon.news/news/transport/vast-majority-elizabeth-line-close-34900703",
-    "tipo": "noticia",
-    "arenin": 10641,
-    "fecha": "2026-11-12T14:23:30.015Z"
-  },
-  {
-    "url": "https://www.timeout.com/uk/news/most-beautiful-places-uk-2026-oxford-city-centre-111326",
-    "tipo": "noticia",
-    "arenin": 10643,
-    "fecha": "2026-11-13T13:41:25.498Z"
-  },
-  {
     "url": "https://www.timeout.com/london/news/shard-christmas-2026-lights-display-switch-on-date-111326",
     "tipo": "noticia",
     "arenin": 10645,
@@ -358,5 +340,23 @@
     "tipo": "noticia",
     "arenin": 10933,
     "fecha": "2026-12-05T14:59:49.905Z"
+  },
+  {
+    "url": "https://www.timeout.com/london/news/two-london-hotels-best-world-telegraph-2026-120626",
+    "tipo": "noticia",
+    "arenin": 10935,
+    "fecha": "2026-12-06T14:57:51.586Z"
+  },
+  {
+    "url": "https://londonist.com/london/history/some-notes-on-the-london-apocalypse",
+    "tipo": "noticia",
+    "arenin": 10937,
+    "fecha": "2026-12-06T14:58:49.746Z"
+  },
+  {
+    "url": "https://www.mylondon.news/whats-on/whats-on-news/croydon-santa-sleigh-route-2026-35017988",
+    "tipo": "noticia",
+    "arenin": 10939,
+    "fecha": "2026-12-06T14:59:55.775Z"
   }
 ]
