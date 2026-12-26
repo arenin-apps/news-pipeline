@@ -1,11 +1,5 @@
 [
   {
-    "url": "https://www.timeout.com/london/news/first-west-end-august-osage-county-lesley-manville-anna-maxwell-martin-lisa-mcgrillis-and-more-120926",
-    "tipo": "noticia",
-    "arenin": 10993,
-    "fecha": "2026-12-09T19:45:31.195Z"
-  },
-  {
     "url": "https://londonist.com/london/christmas-in-london/walking-tour-route-christmas-lights-attractions-london",
     "tipo": "noticia",
     "arenin": 10995,
@@ -358,5 +352,11 @@
     "tipo": "noticia",
     "arenin": 11183,
     "fecha": "2026-12-25T12:54:01.836Z"
+  },
+  {
+    "url": "https://www.mylondon.news/whats-on/food-drink-news/south-london-curry-richard-ayoade-35084348",
+    "tipo": "noticia",
+    "arenin": 11185,
+    "fecha": "2026-12-26T12:12:01.037Z"
   }
 ]
