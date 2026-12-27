@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://londonist.com/london/christmas-in-london/walking-tour-route-christmas-lights-attractions-london",
-    "tipo": "noticia",
-    "arenin": 10995,
-    "fecha": "2026-12-09T19:46:10.963Z"
-  },
-  {
-    "url": "https://secretldn.com/lego-exhibition-design-museum-london/",
-    "tipo": "noticia",
-    "arenin": 11007,
-    "fecha": "2026-12-10T21:40:59.217Z"
-  },
-  {
     "url": "https://www.timeout.com/uk/news/greatest-pub-every-uk-region-good-food-guide-2026-121026",
     "tipo": "noticia",
     "arenin": 11009,
@@ -358,5 +346,17 @@
     "tipo": "noticia",
     "arenin": 11185,
     "fecha": "2026-12-26T12:12:01.037Z"
+  },
+  {
+    "url": "https://londonist.com/london/christmas-in-london/where-to-dispose-recycle-get-rid-of-your-christmas-tree-london",
+    "tipo": "noticia",
+    "arenin": 11187,
+    "fecha": "2026-12-27T12:26:49.013Z"
+  },
+  {
+    "url": "https://www.mylondon.news/news/west-london-news/hammersmith-fulhams-biggest-changes-2027-35089233",
+    "tipo": "noticia",
+    "arenin": 11189,
+    "fecha": "2026-12-27T12:27:42.841Z"
   }
 ]
